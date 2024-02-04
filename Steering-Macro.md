@@ -1,10 +1,10 @@
 ### Online vs Nearline
 
-FairRunOnline vs. FairRunAna
+* FairRunOnline vs. FairRunAna
 
 ### Data Source
 
-* UcesbSource vs. .LMD file
+* stream/transport server or .LMD file
 
 ### Reader 
 
