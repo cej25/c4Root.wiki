@@ -1,10 +1,8 @@
-# Steering Macro
-
 ### Online vs Nearline
 
-* FairRunOnline vs. FairRunAna
+FairRunOnline vs. FairRunAna
 
-### Data Source
+### Data Source
 
 * UcesbSource vs. .LMD file
 
